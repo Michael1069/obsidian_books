@@ -20,13 +20,7 @@
               "icon": "lucide-file-text",
               "title": "The Art Of Persuasion"
             }
-          }
-        ]
-      },
-      {
-        "id": "6c621fa6376b5daf",
-        "type": "tabs",
-        "children": [
+          },
           {
             "id": "f1731a078942b365",
             "type": "leaf",
@@ -42,13 +36,7 @@
               "icon": "lucide-file-text",
               "title": "The Art Of Persuasion"
             }
-          }
-        ]
-      },
-      {
-        "id": "69b3bc7056be72fe",
-        "type": "tabs",
-        "children": [
+          },
           {
             "id": "8708b28797136d58",
             "type": "leaf",
@@ -64,13 +52,7 @@
               "icon": "lucide-file-text",
               "title": "The Art Of Persuasion"
             }
-          }
-        ]
-      },
-      {
-        "id": "81168165b7f01ec7",
-        "type": "tabs",
-        "children": [
+          },
           {
             "id": "1b3cc0de30e3686f",
             "type": "leaf",
@@ -86,13 +68,7 @@
               "icon": "lucide-file-text",
               "title": "The Art Of Persuasion"
             }
-          }
-        ]
-      },
-      {
-        "id": "39902330772ba52f",
-        "type": "tabs",
-        "children": [
+          },
           {
             "id": "4166b25d4edfdca8",
             "type": "leaf",
@@ -108,13 +84,7 @@
               "icon": "lucide-file-text",
               "title": "The Art Of Persuasion"
             }
-          }
-        ]
-      },
-      {
-        "id": "be28b5f4e9d708cd",
-        "type": "tabs",
-        "children": [
+          },
           {
             "id": "5a647a996f4e40b6",
             "type": "leaf",
@@ -130,13 +100,7 @@
               "icon": "lucide-file-text",
               "title": "The Art Of Persuasion"
             }
-          }
-        ]
-      },
-      {
-        "id": "df59a09401bdbd24",
-        "type": "tabs",
-        "children": [
+          },
           {
             "id": "cd69153595d68a57",
             "type": "leaf",
@@ -144,16 +108,17 @@
               "type": "pdf",
               "state": {
                 "file": "Books/Assets/The Art Of Persuasion.pdf",
-                "page": 15,
+                "page": 13,
                 "left": 0,
-                "top": 333,
+                "top": 28,
                 "zoom": 0.5612745098039216
               },
               "icon": "lucide-file-text",
               "title": "The Art Of Persuasion"
             }
           }
-        ]
+        ],
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
